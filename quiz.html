@@ -7,6 +7,7 @@
 
     <link rel="stylesheet" type="text/css" href="stiil/universaalne.css">
     <link rel="stylesheet" type="text/css" href="stiil/quiz.css">
+    <script defer src="skriptid/quiz.js"></script>
 </head>
 <body>
     <header>
@@ -16,10 +17,11 @@
         <a href="index.html">tagasi</a>
     </header>
 
+    <form name="küsimused">
     <div class="küsimused">
         <fieldset>
             <legend>1. Milline näeb välja sinu ideaalne reede õhtu?</legend>
-            <input type="radio" name="q1" id="q1-a" value="A"><label for="q1-a">Teki all, tee käes ja mingi täiesti suvaline dokumentaalfilm taustaks mängimas.</label><br>
+            <input type="radio" name="q1" id="q1-a" value="A" required><label for="q1-a">Teki all, tee käes ja mingi täiesti suvaline dokumentaalfilm taustaks mängimas.</label><br>
             <input type="radio" name="q1" id="q1-b" value="B"><label for="q1-b">Ma pole veel kindel, aga tõenäoliselt lõpetan kuskil peol, kuhu mind algselt ei kutsutudki.</label><br>
             <input type="radio" name="q1" id="q1-c" value="C"><label for="q1-c">Kutsun sõbrad külla, teen midagi eriti uhket süüa ja naudin seltskonda.</label><br>
             <input type="radio" name="q1" id="q1-d" value="D"><label for="q1-d">Teen plaane, kuidas maailma vallutada (või korrastan lihtsalt oma Exceli tabeleid).</label><br>
@@ -28,7 +30,7 @@
 
         <fieldset>
             <legend>2. Vali üks supervõime:</legend>
-            <input type="radio" name="q2" id="q2-a" value="A"><label for="q2-a">Nähtamatus – saaks rahus omaette olla.</label><br>
+            <input type="radio" name="q2" id="q2-a" value="A" required><label for="q2-a">Nähtamatus – saaks rahus omaette olla.</label><br>
             <input type="radio" name="q2" id="q2-b" value="B"><label for="q2-b">Teleporteerumine – kunagi ei pea jala käima ega hilinema.</label><br>
             <input type="radio" name="q2" id="q2-c" value="C"><label for="q2-c">Võime panna kõik inimesed enda ümber naerma ja hästi tundma.</label><br>
             <input type="radio" name="q2" id="q2-d" value="D"><label for="q2-d">Mõtete lugemine – alati kaks sammu teistest ees.</label><br>
@@ -37,7 +39,7 @@
 
         <fieldset>
             <legend>3. Sinu sõbrad iseloomustavad sind kui inimest, kes on...</legend>
-            <input type="radio" name="q3" id="q3-a" value="A"><label for="q3-a">...veidi salapärane, aga alati olemas, kui teda päriselt vaja on.</label><br>
+            <input type="radio" name="q3" id="q3-a" value="A" required><label for="q3-a">...veidi salapärane, aga alati olemas, kui teda päriselt vaja on.</label><br>
             <input type="radio" name="q3" id="q3-b" value="B"><label for="q3-b">...täiesti ettearvamatu ja pisut kaootiline.</label><br>
             <input type="radio" name="q3" id="q3-c" value="C"><label for="q3-c">...soe, usaldusväärne ja seltskonna hing.</label><br>
             <input type="radio" name="q3" id="q3-d" value="D"><label for="q3-d">...terava keelega ja teab alati, mis tegelikult toimub.</label><br>
@@ -46,7 +48,7 @@
 
         <fieldset>
             <legend>4. Mis on sinu lemmik ilm?</legend>
-            <input type="radio" name="q4" id="q4-a" value="A"><label for="q4-a">Hall, udune ja kergelt vihmane sügisilm.</label><br>
+            <input type="radio" name="q4" id="q4-a" value="A" required><label for="q4-a">Hall, udune ja kergelt vihmane sügisilm.</label><br>
             <input type="radio" name="q4" id="q4-b" value="B"><label for="q4-b">Äikesetorm! Mida dramaatilisem, seda parem.</label><br>
             <input type="radio" name="q4" id="q4-c" value="C"><label for="q4-c">Soe suveõhtu, kui päike hakkab loojuma.</label><br>
             <input type="radio" name="q4" id="q4-d" value="D"><label for="q4-d">Päikeseline talvehommik.</label><br>
@@ -55,7 +57,7 @@
 
         <fieldset>
             <legend>5. Kuidas sa käitud, kui satud uude seltskonda?</legend>
-            <input type="radio" name="q5" id="q5-a" value="A"><label for="q5-a">Seisan nurgas.</label><br>
+            <input type="radio" name="q5" id="q5-a" value="A" required><label for="q5-a">Seisan nurgas.</label><br>
             <input type="radio" name="q5" id="q5-b" value="B"><label for="q5-b">Räägin kõigile mingi täiesti veidra fakti ja vaatan, kuidas nad reageerivad.</label><br>
             <input type="radio" name="q5" id="q5-c" value="C"><label for="q5-c">Tutvun kõigiga ja hoolitsen selle eest, et keegi end üksikuna ei tunneks.</label><br>
             <input type="radio" name="q5" id="q5-d" value="D"><label for="q5-d">Analüüsin kiirelt, kes on kõige huvitavam inimene ruumis, ja lähen temaga rääkima.</label><br>
@@ -64,7 +66,7 @@
 
         <fieldset>
             <legend>6. Vali üks snäkk:</legend>
-            <input type="radio" name="q6" id="q6-a" value="A"><label for="q6-a">Tume šokolaad või midagi soolast.</label><br>
+            <input type="radio" name="q6" id="q6-a" value="A" required><label for="q6-a">Tume šokolaad või midagi soolast.</label><br>
             <input type="radio" name="q6" id="q6-b" value="B"><label for="q6-b">Kõige vürtsikamad krõpsud, mis poes leidusid.</label><br>
             <input type="radio" name="q6" id="q6-c" value="C"><label for="q6-c">Ahjusoe kaneelisai.</label><br>
             <input type="radio" name="q6" id="q6-d" value="D"><label for="q6-d">Austrid või mingi peen juust, mille nime keegi hääldada ei oska.</label><br>
@@ -73,7 +75,7 @@
 
         <fieldset>
             <legend>7. Mis on sinu peamine moto elus?</legend>
-            <input type="radio" name="q7" id="q7-a" value="A"><label for="q7-a">"Ära sega mind, ma ei sega sind."</label><br>
+            <input type="radio" name="q7" id="q7-a" value="A" required><label for="q7-a">"Ära sega mind, ma ei sega sind."</label><br>
             <input type="radio" name="q7" id="q7-b" value="B"><label for="q7-b">"Mis saab valesti minna?"</label><br>
             <input type="radio" name="q7" id="q7-c" value="C"><label for="q7-c">"Jagatud rõõm on topeltrõõm."</label><br>
             <input type="radio" name="q7" id="q7-d" value="D"><label for="q7-d">"Kvaliteet on tähtsam kui kvantiteet."</label><br>
@@ -82,7 +84,7 @@
 
         <fieldset>
             <legend>8. VIIGIMURDJA: Keegi tühistab viimasel minutil teie kokkulepitud plaani. Sinu esimene reaktsioon?</legend>
-            <input type="radio" name="q8" id="q8-a" value="A"><label for="q8-a">"JESS! Saan koju jääda!"</label><br>
+            <input type="radio" name="q8" id="q8-a" value="A" required><label for="q8-a">"JESS! Saan koju jääda!"</label><br>
             <input type="radio" name="q8" id="q8-b" value="B"><label for="q8-b">"Kirjutan ja uurin, kas kõik ikka korras."</label><br>
             <input type="radio" name="q8" id="q8-c" value="C"><label for="q8-c">"Okei, täiesti suva, lähen siis üksi kuskile seiklema!"</label><br>
             <input type="radio" name="q8" id="q8-d" value="D"><label for="q8-d">"Ebaviisakas. Jätan selle meelde."</label><br>
@@ -91,7 +93,7 @@
 
         <fieldset>
             <legend>9. VIIGIMURDJA: Milline pitsakate sa oleksid?</legend>
-            <input type="radio" name="q9" id="q9-a" value="A"><label for="q9-a">Küüslauk – tugeva iseloomuga ja mitte päris kõigile.</label><br>
+            <input type="radio" name="q9" id="q9-a" value="A" required><label for="q9-a">Küüslauk – tugeva iseloomuga ja mitte päris kõigile.</label><br>
             <input type="radio" name="q9" id="q9-b" value="B"><label for="q9-b">Jalapeno – vürtsikas ja ootamatu.</label><br>
             <input type="radio" name="q9" id="q9-c" value="C"><label for="q9-c">Sulajuust – teeb kõik paremaks ja hoiab seltskonda koos.</label><br>
             <input type="radio" name="q9" id="q9-d" value="D"><label for="q9-d">Sinihallitusjuust – kallis, spetsiifiline ja peen.</label><br>
@@ -100,7 +102,11 @@
     </div>
 
     <div class="keskel">
-        <button>Vasta</button>
+        <button type="button" id="nupp-vastus">Vasta</button>
+        <p hidden id="vasta-kõigile">Vasta kõigile küsimustele!</p>
     </div>
+    </form>
+
+    <output id="tulemus"></output>
 </body>
 </html>
