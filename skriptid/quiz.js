@@ -32,9 +32,10 @@ function arvutaTulemus() {
     }
 
     if (viigis.length == 1) {
-        vorm.hidden = true;
-        nupp.hidden = true;
-        document.getElementById("tulemus-" + viigis[0]).hidden = false;
+        const url = window.location.href;
+        const uusSeen = {A: "puravik", B: "karbseseen", C: "kukeseen", D: "tryhvel", E: "sampinjon"}[viigis[0]];
+        const uusUrl = url.substring(0, url.lastIndexOf("quiz.html")) + "tulemus-" + uusSeen + ".html";
+        window.location.replace(uusUrl);
     } else {
         for (const e of document.getElementsByClassName("tavaküsimus")) {
             e.hidden = true;
