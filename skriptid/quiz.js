@@ -30,7 +30,24 @@ function arvutaTulemus() {
     } else if (v == suurim) {
         viigis.push(k);
     }
-    tulemustekst.value = viigis;
+
+    if (viigis.length == 1) {
+        vorm.hidden = true;
+        nupp.hidden = true;
+        document.getElementById("tulemus-" + viigis[0]).hidden = false;
+    } else {
+        for (const e of document.getElementsByClassName("tavaküsimus")) {
+            e.hidden = true;
+        }
+        document.getElementById("q9").hidden = false;
+        document.getElementById("q9-A").required = true;
+        for (const q of viigis) {
+            document.getElementById("q9-" + q).hidden = false;
+            document.getElementById("q9-tekst-" + q).hidden = false;
+            document.getElementById("q9-br-" + q).hidden = false;
+        }
+    }
+    
 }
 
 function kontrolli() {
