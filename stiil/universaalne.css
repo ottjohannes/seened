@@ -14,11 +14,17 @@ header {
     background-color: #ccaa66;
 }
 
+header > * {
+    color:black;
+    margin-inline: 1em;
+}
+
 .vahe {
     flex-grow: 1;
 }
 
-header > * {
-    color:black;
-    margin-inline: 1em;
+.keskel {
+    width: 100%;
+    display: flex;
+    justify-content: center;
 }

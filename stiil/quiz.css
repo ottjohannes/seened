@@ -1,0 +1,14 @@
+.küsimused {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+fieldset {
+    border-radius: 10px;
+    border-width: 5px;
+    background-color: #ffbb55;
+}
+
+legend {
+}
