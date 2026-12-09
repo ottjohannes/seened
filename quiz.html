@@ -7,6 +7,7 @@
 
     <link rel="stylesheet" type="text/css" href="stiil/universaalne.css">
     <link rel="stylesheet" type="text/css" href="stiil/quiz.css">
+    <script defer src="skriptid/quiz.js"></script>
 </head>
 <body>
     <header>
@@ -16,31 +17,45 @@
         <a href="index.html">tagasi</a>
     </header>
 
+    <form name="küsimused">
     <div class="küsimused">
         <fieldset>
             <legend>a</legend>
 
-            <input type="radio" name="a" id="a-1"> <label for="a-1">a-1</label> <br>
-            <input type="radio" name="a" id="a-2"> <label for="a-2">a-2</label> <br>
-            <input type="radio" name="a" id="a-3"> <label for="a-3">a-3</label> <br>
+            <input type="radio" name="a" id="a-1" value="A" required>
+            <label for="a-1">a-1</label> <br>
+            <input type="radio" name="a" id="a-2" value="B">
+            <label for="a-2">a-2</label> <br>
+            <input type="radio" name="a" id="a-3" value="C">
+            <label for="a-3">a-3</label> <br>
         </fieldset>
         <fieldset>
             <legend>b</legend>
             
-            <input type="radio" name="b" id="b-1"> <label for="b-1">b-1</label> <br>
-            <input type="radio" name="b" id="b-2"> <label for="b-2">b-2</label> <br>
-            <input type="radio" name="b" id="b-3"> <label for="b-3">b-3------</label> <br>
+            <input type="radio" name="b" id="b-1" value="A" required>
+            <label for="b-1">b-1</label> <br>
+            <input type="radio" name="b" id="b-2" value="B">
+            <label for="b-2">b-2</label> <br>
+            <input type="radio" name="b" id="b-3" value="C">
+            <label for="b-3">b-3------</label> <br>
         </fieldset>
         <fieldset>
             <legend>c</legend>
             
-            <input type="radio" name="c" id="b-1"> <label for="b-1">b-1</label> <br>
-            <input type="radio" name="c" id="b-2"> <label for="b-2">b-2 -------------</label> <br>
-            <input type="radio" name="c" id="b-3"> <label for="b-3">b-3</label> <br>
+            <input type="radio" name="c" id="b-1" value="A" required>
+            <label for="b-1">b-1</label> <br>
+            <input type="radio" name="c" id="b-2" value="B">
+            <label for="b-2">b-2 -------------</label> <br>
+            <input type="radio" name="c" id="b-3" value="C">
+            <label for="b-3">b-3</label> <br>
         </fieldset>
     </div>
     <div class="keskel">
-        <button>Vasta</button>
+        <button type="button" id="nupp-vastus">Vasta</button>
+        <p hidden id="vasta-kõigile">Vasta kõigile küsimustele!</p>
     </div>
+    </form>
+
+    <output id="tulemus"></output>
 </body>
 </html>
