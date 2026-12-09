@@ -8,17 +8,18 @@
 
 fieldset {
     flex-grow: 1;
-    border: 5px solid #55bbff;
-    border-radius: 10px;
-    background-color: #ffbb55;
+    border: 2px solid #8b7355;
+    border-radius: 12px;
+    margin: 10px;
 
-    font-size: 16px;
+    font-size: 1.25em;
 }
 
 legend {
-    background-color: #ffdd99;
+    background-color: #ffbb55;
     
-    font-size: 18px;
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.25);
+    font-size: 1.1em;
 }
 
 button {
@@ -28,13 +29,20 @@ button {
 
     border: 2px solid black;
     border-radius: 5px;
-    background-color: #ffbb55;
+    background-color: rgba(244, 241, 234, 0.95);
 
-    font-size: 20px;
+    font-size: 1.5em;
+}
+
+fieldset, button {
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+    background-color: rgba(244, 241, 234, 0.95);
+    color: #2c2c2c;
 }
 
 #vasta-kõigile {
     margin: 10px;
+    font-size: 1.25em;
 }
 
 input {

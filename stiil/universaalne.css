@@ -1,19 +1,35 @@
 body {
     margin: 0;
 
-    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
-    background-color: #ffcc77;
+    font-family: sans-serif;
+    background-color: #f4be6b;
 }
 
 header {
     position: sticky;
     top: 0;
-
+    padding: 20px;
     width: 100%;
+    box-sizing: border-box;
+
     display: flex;
     align-items: center;
-    background-color: #ccaa66;
     z-index: 10;
+
+    background-color: rgba(244, 241, 234, 0.95);
+    color: #2c2c2c;
+    border-bottom: 2px solid #8b7355;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
+}
+
+header h1 {
+    margin: 0 1em 8px 0;
+}
+
+header h2 {
+    margin: 0 0 4px 0;
+    font-size: 1.25em;
+    font-weight: normal;
 }
 
 header > * {
@@ -21,8 +37,22 @@ header > * {
     margin-inline: 1em;
 }
 
-header > a {
-    font-size: 20px;
+header a {
+    display: inline-block;
+    padding: 8px 18px;
+    background-color: #4a6741;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+header a:hover {
+    background-color: #3a5233;
+}
+
+h1, h2 {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
 }
 
 .vahe {
