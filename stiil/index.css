@@ -21,3 +21,27 @@
     display: flex;
     justify-content: space-evenly;
 }
+
+.vaheleht:hover {
+    transform: scale(1.05);
+    background-color: rgba(210, 207, 200, 0.95);
+}
+
+.seened {
+    display: flex;
+}
+
+.seened img {
+    width: 135px;
+    aspect-ratio: 1;
+    object-fit: cover;
+    flex-grow: 1;
+
+    border-radius: 50%;
+    border: 3px solid #f4f1ea;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.seened img:hover {
+    filter: saturate(0.6);
+}
