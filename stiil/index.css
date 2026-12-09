@@ -1,7 +1,8 @@
 .vaheleht {
     box-sizing: border-box;
-    width: 200px;
+    width: 30%;
     height: 200px;
+    min-width: 200px;
     border: 2px solid #8b7355;
     border-radius: 12px;
     margin: 10px;
@@ -11,8 +12,9 @@
     
     background-color: rgba(244, 241, 234, 0.95);
     color: #2c2c2c;
-    font-size: 1.25em;
+    font-size: 1.3em;
     text-decoration: none;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
 }
 
 .lingid {
