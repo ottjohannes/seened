@@ -1,0 +1,48 @@
+body {
+    background-color: #f4be6b;
+    margin: 0;
+    font-family: sans-serif;
+    color: #111111;
+}
+
+.tulemus-konteiner {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.tulemus-kirjeldus {
+    font-size: 1.25em;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.tulemus-pilt {
+    max-width: 340px;
+    width: 100%;
+    height: auto;
+    border-radius: 12px;
+    border: 3px solid #2b9ce5;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+.uuesti-nupp {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 10px 24px;
+    background-color: #f4b459;
+    color: #111111;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #222222;
+    border-radius: 6px;
+}
+
+.uuesti-nupp:hover {
+    background-color: #eaa442;
+}
