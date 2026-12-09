@@ -7,16 +7,22 @@ body {
 
 header {
     position: sticky;
+    top: 0;
 
     width: 100%;
     display: flex;
     align-items: center;
     background-color: #ccaa66;
+    z-index: 10;
 }
 
 header > * {
     color:black;
     margin-inline: 1em;
+}
+
+header > a {
+    font-size: 20px;
 }
 
 .vahe {
@@ -26,5 +32,6 @@ header > * {
 .keskel {
     width: 100%;
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    align-items: center;
 }
