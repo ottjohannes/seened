@@ -27,21 +27,36 @@
     background-color: rgba(210, 207, 200, 0.95);
 }
 
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: stretch;
+}
+
+.vertikaalne {
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
 .seened {
     display: flex;
 }
 
 .seened img {
-    width: 135px;
+    width: 80px;
     aspect-ratio: 1;
     object-fit: cover;
     flex-grow: 1;
+    margin: 5px;
 
-    border-radius: 50%;
+    border-radius: 25%;
     border: 3px solid #f4f1ea;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
 }
 
 .seened img:hover {
-    filter: saturate(0.6);
+    filter: saturate(0.7);
 }
